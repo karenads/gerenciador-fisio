@@ -3,11 +3,21 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane prefHeight="200.0" prefWidth="300.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12"
+<AnchorPane prefHeight="240.0" prefWidth="320.0"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.example.back.LoginController">
-     <children>
-      <Button layoutX="126.0" layoutY="121.0" onAction="#onLoginButtonClick" text="Login" />
-      <Label layoutX="59.0" layoutY="51.0" text="Key:" />
-      <TextField fx:id="txtKey" layoutX="90.0" layoutY="47.0" />
-     </children>
+
+    <children>
+        <Label layoutX="39.0" layoutY="99.0" text="Chave inicial:" />
+
+        <TextField fx:id="txtKey" layoutX="116.0" layoutY="95.0" />
+
+        <Label layoutX="39.0" layoutY="161.0"
+               text="Primeiro acesso: somente chave inicial." />
+
+        <Button layoutX="136.0" layoutY="190.0"
+                onAction="#onLoginButtonClick"
+                text="Entrar" />
+    </children>
 </AnchorPane>

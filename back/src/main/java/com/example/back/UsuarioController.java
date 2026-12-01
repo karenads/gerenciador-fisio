@@ -10,118 +10,112 @@ import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
-import java.io.BufferedReader;
 import java.io.IOException;
-import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
-import java.net.MalformedURLException;
 import java.net.URL;
+import java.nio.charset.StandardCharsets;
 
 public class UsuarioController {
 
-    @FXML
-    private TextField txtNome;
-
-    @FXML
-    private TextField txtCpf;
-
-    @FXML
-    private TextField txtEmail;
-
-    @FXML
-    private PasswordField txtSenha;
+    @FXML private TextField txtNome;
+    @FXML private TextField txtCpf;
+    @FXML private TextField txtEmail;
+    @FXML private PasswordField txtSenha;
+    @FXML private TextField txtRazaoSocial;
+    @FXML private TextField txtNomeFantasia;
+    @FXML private TextField txtCnpj;
 
     @FXML
     public void salvarUsuario(ActionEvent event) throws Exception {
 
+        if (txtNome.getText().isBlank() || txtCpf.getText().isBlank()
+                || txtEmail.getText().isBlank() || txtSenha.getText().isBlank()
+                || txtRazaoSocial.getText().isBlank() || txtNomeFantasia.getText().isBlank()
+                || txtCnpj.getText().isBlank()) {
 
-        //Validar Dados
-
-        String jsonRequest = String.format("{\n" +
-                        "  \"nome\": \"%s\",\n" +
-                        "  \"email\": \"%s\",\n" +
-                        "  \"senha\": \"%s\",\n" +
-                        "  \"cpf\": \"%s\",\n" +
-                        "  \"secretKey\": \"%s\"\n" +
-                        "}", txtNome.getText(),
-                txtEmail.getText(),
-                txtSenha.getText(),
-                txtCpf.getText(),
-                "sakjbhaskjcdhaiubshLKVAShfbdw68asd65d");
-
-        int respostaApi = executaMetodoAPI("http://localhost:8080/usuarios/admin",jsonRequest,"POST");
-
-
-        if(respostaApi ==200){
-            showMessage(Alert.AlertType.INFORMATION,"Usuario salv com sucesso!");
-            voltar(event);
-
-        }else {
-            showMessage(Alert.AlertType.ERROR,"Erro ao salvar usuário!");
+            showMessage(Alert.AlertType.ERROR, "Preencha todos os campos!");
+            return;
         }
 
+        String jsonRequest = String.format("{\"nome\":\"%s\","
+                        + "\"email\":\"%s\","
+                        + "\"senha\":\"%s\","
+                        + "\"cpf\":\"%s\","
+                        + "\"razaoSocial\":\"%s\","
+                        + "\"nomeFantasia\":\"%s\","
+                        + "\"cnpj\":\"%s\"}",
+                txtNome.getText(), txtEmail.getText(), txtSenha.getText(),
+                txtCpf.getText(), txtRazaoSocial.getText(),
+                txtNomeFantasia.getText(), txtCnpj.getText());
 
+        try {
+            int resposta = executaMetodoAPI(
+                    "http://localhost:8080/usuarios/admin",
+                    jsonRequest,
+                    "POST"
+            );
 
+            if (resposta == 200) {
+                showMessage(
+                        Alert.AlertType.INFORMATION,
+                        "Empresa e administrador salvos com sucesso!"
+                );
+                voltar(event);
+            } else {
+                showMessage(
+                        Alert.AlertType.ERROR,
+                        "Erro ao cadastrar empresa e administrador! Código: " + resposta
+                );
+            }
 
-
+        } catch (Exception e) {
+            showMessage(
+                    Alert.AlertType.ERROR,
+                    "Erro ao salvar administrador: " + e.getMessage()
+            );
+        }
     }
-
 
     @FXML
     public void voltar(ActionEvent event) throws IOException {
-        FXMLLoader loader =
-                new FXMLLoader(getClass().getResource("/com/example/back/menu-view.fxml"));
+
+        FXMLLoader loader = new FXMLLoader(
+                getClass().getResource("/com/example/back/menu-view.fxml")
+        );
 
         Scene scene = new Scene(loader.load());
+
         Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         stage.setScene(scene);
-
     }
 
-    private int executaMetodoAPI(String url,String json,String protocoloHttp)
-            throws Exception {
+    private int executaMetodoAPI(String url, String json, String metodo) throws Exception {
 
+        HttpURLConnection connection =
+                (HttpURLConnection) new URL(url).openConnection();
 
-        URL urlAPI = new URL(url);
-        HttpURLConnection connection = (HttpURLConnection) urlAPI.openConnection();
-        connection.setRequestMethod(protocoloHttp);
+        connection.setRequestMethod(metodo);
+        connection.setRequestProperty("Content-Type", "application/json");
         connection.setDoOutput(true);
 
-
-        if(!json.isEmpty()){
-            connection.setRequestProperty("Content-Type","application/json");
-
-            try (OutputStream os = connection.getOutputStream()){
-                os.write(json.getBytes());
-            }
-
+        try (OutputStream os = connection.getOutputStream()) {
+            os.write(json.getBytes(StandardCharsets.UTF_8));
         }
 
-//        var  br = new BufferedReader(new InputStreamReader((connection.getInputStream())));
-//       var sb = new StringBuilder();
-//        String output;
-//        while ((output = br.readLine()) != null) {
-//            sb.append(output);
-//        }
-//
-//        var retornoBody = sb.toString();
+        int resposta = connection.getResponseCode();
 
-        return connection.getResponseCode();
+        connection.disconnect();
 
-
-
-
-
-
-
+        return resposta;
     }
-    private void showMessage(Alert.AlertType type, String msg){
-        Alert alerta =new Alert(type);
+
+    private void showMessage(Alert.AlertType type, String msg) {
+
+        Alert alerta = new Alert(type);
         alerta.setTitle("Mensagem do Sistema!");
         alerta.setHeaderText(null);
         alerta.setContentText(msg);
         alerta.showAndWait();
     }
-
 }

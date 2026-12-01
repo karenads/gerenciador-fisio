@@ -5,7 +5,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9656c528-ed6d-4ad5-9f1c-8219149ee8f6" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/pacientes/[codigo]/editar/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/pacientes/[codigo]/editar/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/pacientes/components/PacienteForm.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/pacientes/components/PacienteForm.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/pacientes/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/pacientes/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/sessoes/[codigo]/editar/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/sessoes/[codigo]/editar/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/sessoes/components/SessaoForm.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/sessoes/components/SessaoForm.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/sessoes/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/sessoes/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/tratamentos/[codigo]/editar/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/tratamentos/[codigo]/editar/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/tratamentos/components/TratamentoForm.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/tratamentos/components/TratamentoForm.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/tratamentos/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/tratamentos/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/usuarios/[codigo]/editar/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/usuarios/[codigo]/editar/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/usuarios/components/UsuarioForm.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/usuarios/components/UsuarioForm.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/(sistema)/usuarios/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/(sistema)/usuarios/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/components/Header.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/components/Header.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/components/Sidebar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/components/Sidebar.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/login/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../app/login/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/types/sessao.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../app/types/sessao.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/types/tratamento.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../app/types/tratamento.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../app/types/usuario.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../app/types/usuario.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/back/AdminApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/back/AdminApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/back/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/back/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/back/MenuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/back/MenuController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/back/UsuarioController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/back/UsuarioController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/back/cadastro-usuario-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/back/cadastro-usuario-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/back/login-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/back/login-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/back/menu-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/back/menu-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,18 +44,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "karenads"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;karenads&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/karenads/gerenciador-fisio.git",
-    "accountId": "96d7715e-33e4-43e5-be47-92af28d8b647"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/karenads/gerenciador-fisio.git&quot;,
+    &quot;accountId&quot;: &quot;96d7715e-33e4-43e5-be47-92af28d8b647&quot;
   }
-}]]></component>
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -36,91 +65,113 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.161184490133201E-148" />
-      <entry key="MS500" value="4.5570387118293175E-30" />
-      <entry key="S2" value="7.281451663499107E-8" />
-      <entry key="S5" value="0.0021032691343976784" />
-      <entry key="S10" value="0.06479219205753285" />
-      <entry key="S30" value="0.6374300134785217" />
-      <entry key="S60" value="1.1344248359657176" />
-      <entry key="M2" value="1.7083971497141945" />
-      <entry key="M5" value="4.399397367874004" />
-      <entry key="M10" value="9.5841269708569" />
-      <entry key="M15" value="13.390000465171846" />
-      <entry key="M30" value="19.387311530552285" />
-      <entry key="H1" value="23.620613366847465" />
-      <entry key="H2" value="26.14818369679854" />
-      <entry key="H4" value="27.53092080124115" />
-      <entry key="D1" value="28.748918817263746" />
-      <entry key="W1" value="28.9639753587074" />
-    </decayedCancelled>
-    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000003437763372" />
-      <entry key="S5" value="1.0038807502903284" />
-      <entry key="S10" value="1.0878841316119754" />
-      <entry key="S30" value="1.7054210861691668" />
-      <entry key="S60" value="2.198627045126643" />
-      <entry key="M2" value="2.773977086336605" />
-      <entry key="M5" value="5.9601167575351015" />
-      <entry key="M10" value="12.75682158055448" />
-      <entry key="M15" value="17.774476681432766" />
-      <entry key="M30" value="25.615874954379205" />
-      <entry key="H1" value="31.09640283118382" />
-      <entry key="H2" value="34.348221303841186" />
-      <entry key="H4" value="36.121043202537955" />
-      <entry key="D1" value="37.679193364919364" />
-      <entry key="W1" value="37.953979482555155" />
+      <entry key="S2" value="1.000000072386773" />
+      <entry key="S5" value="1.0020983181953895" />
+      <entry key="S10" value="1.0647158891292277" />
+      <entry key="S30" value="1.6371796907136202" />
+      <entry key="S60" value="2.1342020662181267" />
+      <entry key="M2" value="2.7082294004392273" />
+      <entry key="M5" value="5.399224570240998" />
+      <entry key="M10" value="10.58393874840518" />
+      <entry key="M15" value="14.389825153988179" />
+      <entry key="M30" value="20.38718461406463" />
+      <entry key="H1" value="24.620536052099972" />
+      <entry key="H2" value="27.148140902781236" />
+      <entry key="H4" value="28.53089827273216" />
+      <entry key="D1" value="29.748914896396602" />
+      <entry key="W1" value="29.96397479439348" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.8888426811665702" />
+      <entry key="MS500" value="0.9767085289622274" />
+      <entry key="S2" value="0.9941259130509033" />
+      <entry key="S5" value="1.0015176897172349" />
+      <entry key="S10" value="1.0866029780923494" />
+      <entry key="S30" value="1.7047513566104953" />
+      <entry key="S60" value="2.1981952954184547" />
+      <entry key="M2" value="2.7737047066706197" />
+      <entry key="M5" value="5.959882658638817" />
+      <entry key="M10" value="12.756571049625439" />
+      <entry key="M15" value="17.77424396564204" />
+      <entry key="M30" value="25.61570726341946" />
+      <entry key="H1" value="31.096301046759535" />
+      <entry key="H2" value="34.348165089673735" />
+      <entry key="H4" value="36.121013644745375" />
+      <entry key="D1" value="37.679188226113546" />
+      <entry key="W1" value="37.95397874308625" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4821714897400462E-4" />
-      <entry key="MS500" value="0.1714666610738247" />
-      <entry key="S2" value="0.6434948983816148" />
-      <entry key="S5" value="0.8434129980396756" />
-      <entry key="S10" value="1.0564524531711084" />
-      <entry key="S30" value="2.2788280847558458" />
-      <entry key="S60" value="3.2879997573341564" />
-      <entry key="M2" value="4.4526452179925045" />
-      <entry key="M5" value="10.323595594036846" />
-      <entry key="M10" value="22.292340617129064" />
-      <entry key="M15" value="31.116384550491535" />
-      <entry key="M30" value="44.96670492399894" />
-      <entry key="H1" value="54.6943969385162" />
-      <entry key="H2" value="60.48379262894049" />
-      <entry key="H4" value="63.64530226421172" />
-      <entry key="D1" value="66.4269497731548" />
-      <entry key="W1" value="66.91778746931875" />
+      <entry key="MS100" value="0.888974422894659" />
+      <entry key="MS500" value="1.1441814792657075" />
+      <entry key="S2" value="1.6338403047724888" />
+      <entry key="S5" value="1.839073741036953" />
+      <entry key="S10" value="2.054030659138301" />
+      <entry key="S30" value="3.277540468398823" />
+      <entry key="S60" value="4.287157712455265" />
+      <entry key="M2" value="5.452109817144917" />
+      <entry key="M5" value="11.323150830731295" />
+      <entry key="M10" value="23.291883179381152" />
+      <entry key="M15" value="32.11596406048443" />
+      <entry key="M30" value="45.96640400900467" />
+      <entry key="H1" value="55.69421464019189" />
+      <entry key="H2" value="61.48369200480093" />
+      <entry key="H4" value="64.64524936506302" />
+      <entry key="D1" value="67.42694057725726" />
+      <entry key="W1" value="67.91778614605589" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="3KTamh2xrrConlPcYm0nliQqw5U" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AdminApplication.executor": "Debug",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AdminApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.Launcher.executor&quot;: &quot;Debug&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/karen.moreira/IdeaProjects/gerenciador-fisio/front/back&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration name="Launcher" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.back.Launcher" />
+      <module name="back" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.back.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Launcher" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
