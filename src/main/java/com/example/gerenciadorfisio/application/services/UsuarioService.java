@@ -1,3 +1,4 @@
+
 package com.example.gerenciadorfisio.application.services;
 
 import com.example.gerenciadorfisio.application.ports.UsuarioPorta;
@@ -9,7 +10,6 @@ import com.example.gerenciadorfisio.domain.repository.EmpresaRepository;
 import com.example.gerenciadorfisio.domain.valueobject.CPF;
 import com.example.gerenciadorfisio.domain.valueobject.CNPJ;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
@@ -29,9 +29,6 @@ public class UsuarioService implements UsuarioPorta {
 
     @Autowired
     private TokenService tokenService;
-
-    @Value("${spring.admin-secret}")
-    private String secret;
 
     private final PasswordEncoder passwordEncoder = new BCryptPasswordEncoder();
 
@@ -84,13 +81,11 @@ public class UsuarioService implements UsuarioPorta {
     @Override
     @Transactional
     public CriarAdminResponse criarAdmin(CriarAdminRequest request) {
-        if (secret == null || secret.isBlank() || !secret.equals(request.secretKey())) {
-            throw new IllegalArgumentException("Chave de administrador inválida!");
-        }
         if (request.razaoSocial() == null || request.razaoSocial().isBlank()
                 || request.nomeFantasia() == null || request.nomeFantasia().isBlank()) {
             throw new IllegalArgumentException("Informe os dados da clínica!");
         }
+
         String cnpj = new CNPJ(request.cnpj()).toString().replaceAll("\\D", "");
         if (empresaRepository.existsByCnpj(cnpj)) {
             throw new IllegalArgumentException("CNPJ já cadastrado!");
@@ -109,6 +104,7 @@ public class UsuarioService implements UsuarioPorta {
         usuario.setEmpresa(empresa);
         usuario.setSenha(passwordEncoder.encode(request.senha()));
         usuarioRepository.save(usuario);
+
         return new CriarAdminResponse(usuario.getId(), "Empresa e administrador criados com sucesso!");
     }
 

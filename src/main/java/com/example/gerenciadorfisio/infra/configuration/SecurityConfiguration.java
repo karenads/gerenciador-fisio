@@ -1,4 +1,4 @@
-package com.example.gerenciadorfisio.configuration;
+package com.example.gerenciadorfisio.infra.configuration;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.web.servlet.FilterRegistrationBean;
@@ -11,6 +11,7 @@ import org.springframework.security.config.annotation.web.configurers.AbstractHt
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+import com.example.gerenciadorfisio.configuration.JwtFilter;
 
 @Configuration
 public class SecurityConfiguration {
